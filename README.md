@@ -35,8 +35,10 @@ npm install
 npm run dev
 ```
 
-Autores:
+• Autores:
 
-• Bruno Chirico
+Bruno Chirico
 
-• Alan García
+• Contribuidores:
+
+Alan García
